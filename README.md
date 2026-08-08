@@ -22,10 +22,10 @@
 
 CrisisConnect/
 │
-├── 📄 index.html                        ← HOME PAGE (START HERE)
-├── 📄 README.md                         ← How to run
+├── 📄 index.html                        
+├── 📄 README.md                        
 │
-├── 📁 pages/                            ← All app pages
+├── 📁 pages/                            
 │   ├── login.html
 │   ├── dashboard.html
 │   ├── incidents.html
